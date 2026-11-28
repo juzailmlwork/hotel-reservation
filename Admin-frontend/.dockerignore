@@ -1,0 +1,19 @@
+# Dependencies and build output (rebuilt inside the image)
+node_modules
+dist
+
+# Env files: VITE_API_URL is passed as a build arg instead
+.env
+.env.*
+!.env.example
+
+# Tests, tooling and editor files are not needed in the image
+tests
+coverage
+*.log
+.git
+.gitignore
+.vscode
+.idea
+Dockerfile
+.dockerignore
