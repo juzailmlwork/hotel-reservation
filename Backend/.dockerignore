@@ -1,0 +1,21 @@
+# Dependencies (reinstalled inside the image)
+node_modules
+
+# Env files: pass values at run time with -e or --env-file
+.env
+.env.*
+!.env.example
+
+# Local JSON database: the container starts with its own empty data
+data.json
+
+# Tests, tooling and editor files are not needed in the image
+tests
+coverage
+*.log
+.git
+.gitignore
+.vscode
+.idea
+Dockerfile
+.dockerignore
